@@ -33,7 +33,7 @@ flowchart LR
 git clone https://github.com/asqallan-abbas/ai-support-copilot-platform.git
 cd ai-support-copilot-platform
 python3 main.py
-python3 -m pytest tests/ -q   # or: python3 -m unittest discover tests
+python3 -m unittest discover tests -v   # standard library only, no installs
 ```
 
 ## Demo output (summary)

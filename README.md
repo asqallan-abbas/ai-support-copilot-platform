@@ -57,3 +57,8 @@ production system, no real customers. I can explain the architecture and trade-o
 
 ## License
 MIT
+
+## Manager Dashboard
+
+Open [`dashboard/index.html`](dashboard/index.html) in a browser for the manager dashboard view of the platform.
+
